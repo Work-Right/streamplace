@@ -10,7 +10,7 @@ ENV DOCKERFILE_HASH $DOCKERFILE_HASH
 # You'll probably need to bump golangci-lint if you bump go
 ENV GO_VERSION 1.27.3
 ENV GOLANGCI_LINT_VERSION 2.15.0
-ENV NODE_VERSION 26.13.0
+ENV NODE_VERSION 26.15.1
 ENV DEBIAN_FRONTEND noninteractive
 
 ADD docker/sources.list /etc/apt/sources.list
